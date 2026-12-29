@@ -16,6 +16,29 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../assets/styles.css" />
+  <style>
+    .sobre-split { display: grid; grid-template-columns: 1.35fr 0.85fr; gap: 3rem; align-items: start; }
+    .sobre-portrait-card { background: var(--sand, #EAE3D5); border: 1px solid rgba(29, 59, 56, 0.14); border-radius: 14px; padding: 1.25rem; }
+    .sobre-portrait-arch { width: 100%; aspect-ratio: 4 / 5; border-radius: 140px 140px 10px 10px; overflow: hidden; border: 1px solid rgba(29, 59, 56, 0.18); }
+    .sobre-portrait-arch img { width: 100%; height: 100%; object-fit: cover; object-position: center 16%; display: block; }
+    .sobre-portrait-cap { margin-top: 0.9rem; display: flex; justify-content: space-between; font-size: 0.85rem; color: #5A554E; font-weight: 500; }
+    .timeline-split { display: grid; grid-template-columns: 1.35fr 0.85fr; gap: 3rem; align-items: start; margin-top: 2.5rem; }
+    .edu-timeline { list-style: none; padding: 0; margin: 1.25rem 0 0; border-left: 2px solid rgba(176, 98, 62, 0.35); padding-left: 1.5rem; display: flex; flex-direction: column; gap: 1.35rem; }
+    .edu-timeline li { position: relative; background: #F8F5EE; border: 1px solid rgba(29, 59, 56, 0.12); border-radius: 10px; padding: 1.1rem 1.25rem; }
+    .edu-timeline li::before { content: ""; position: absolute; left: -1.92rem; top: 1.35rem; width: 10px; height: 10px; border-radius: 50%; background: #B0623E; border: 2px solid #F4F1EA; }
+    .edu-year { display: inline-block; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #B0623E; margin-bottom: 0.35rem; }
+    .edu-title { display: block; font-family: "Source Serif 4", Georgia, serif; font-size: 1.15rem; font-weight: 600; color: #1D3B38; margin-bottom: 0.25rem; }
+    .edu-desc { font-size: 0.95rem; line-height: 1.55; color: #4A4640; margin: 0; }
+    .emblema-card { background: #1D3B38; color: #F5F2EB; border-radius: 14px; overflow: hidden; border: 1px solid rgba(29, 59, 56, 0.2); }
+    .emblema-card img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; opacity: 0.92; }
+    .emblema-card-body { padding: 1.35rem 1.4rem; }
+    .emblema-card-body p { font-size: 0.94rem; line-height: 1.58; color: #C6D1CD; margin: 0; }
+    .emblema-card-body strong { color: #F5F2EB; }
+    @media (max-width: 820px) {
+      .sobre-split, .timeline-split { grid-template-columns: 1fr; gap: 1.75rem; }
+      .sobre-portrait-card { max-width: 340px; }
+    }
+  </style>
 </head>
 <body>
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
@@ -72,26 +95,67 @@
     </section>
 
     <section class="band band-light">
-      <div class="container prose">
-        <h2>Apresentação</h2>
-        <p>
-          Sou graduado em Psicologia pela Pontifícia Universidade Católica do Paraná (PUCPR, 2016), com período sanduíche na Universidad de Guadalajara (UdeG), no México (2014), e Mestre em Psicologia pela Universidade Federal do Paraná (UFPR, 2019), com pesquisa dedicada ao conceito de complexo cultural na Psicologia Analítica.
-        </p>
-        <p>
-          Atuo há cerca de dez anos na clínica psicológica com adultos. Entre 2020 e 2022, fui professor convidado na pós-graduação em Psicologia Analítica do Centro Universitário Autônomo do Brasil (UNIBRASIL), lecionando o módulo <em>Perspectivas da dimensão social e cultural em Psicologia Analítica</em>, além de ter realizado estágio em docência na graduação da UFPR durante o mestrado.
-        </p>
-        <p>
-          Complementei minha formação com estudos em Economia, estatística, matemática financeira e métodos quantitativos aplicados à pesquisa. Esse cruzamento sustenta hoje meu interesse pelas relações entre psique, trabalho, dinheiro e cultura contemporânea.
-        </p>
+      <div class="container">
+        <div class="sobre-split">
+          <div class="prose">
+            <h2>Apresentação</h2>
+            <p>
+              Sou graduado em Psicologia pela Pontifícia Universidade Católica do Paraná (PUCPR, 2016), com período sanduíche na Universidad de Guadalajara (UdeG), no México (2014), e Mestre em Psicologia pela Universidade Federal do Paraná (UFPR, 2019), com pesquisa dedicada ao conceito de complexo cultural na Psicologia Analítica.
+            </p>
+            <p>
+              Atuo há cerca de dez anos na clínica psicológica com adultos. Entre 2020 e 2022, fui professor convidado na pós-graduação em Psicologia Analítica do Centro Universitário Autônomo do Brasil (UNIBRASIL), lecionando o módulo <em>Perspectivas da dimensão social e cultural em Psicologia Analítica</em>, além de ter realizado estágio em docência na graduação da UFPR durante o mestrado.
+            </p>
+            <p>
+              Complementei minha formação com estudos em Economia, estatística, matemática financeira e métodos quantitativos aplicados à pesquisa. Esse cruzamento sustenta hoje meu interesse pelas relações entre psique, trabalho, dinheiro e cultura contemporânea.
+            </p>
+          </div>
+          <aside class="sobre-portrait-card">
+            <div class="sobre-portrait-arch">
+              <img src="../assets/cauan-retrato.jpg" alt="Cauan Esplugues Silva, psicólogo clínico e pesquisador" width="800" height="1067" />
+            </div>
+            <div class="sobre-portrait-cap">
+              <span>Cauan Esplugues Silva</span>
+              <span>CRP 08/23.691</span>
+            </div>
+          </aside>
+        </div>
 
-        <h2>Formação acadêmica</h2>
-        <ul>
-          <li><strong>Mestrado em Psicologia (2017–2019),</strong> Universidade Federal do Paraná (UFPR). Dissertação: <em>O conceito de Complexo Cultural em Psicologia Analítica</em>. Orientação: Prof. Dr. Carlos Augusto Serbena.</li>
-          <li><strong>Graduação em Psicologia (2012–2016),</strong> Pontifícia Universidade Católica do Paraná (PUCPR).</li>
-          <li><strong>Intercâmbio Acadêmico (2014),</strong> Universidad de Guadalajara (UdeG), México (Bolsista Santander Universidades).</li>
-          <li><strong>Estudos complementares em Ciências Econômicas (2023–2026),</strong> com base em economia, estatística e análise de dados.</li>
-        </ul>
+        <div class="timeline-split">
+          <div class="prose">
+            <h2>Formação acadêmica</h2>
+            <ol class="edu-timeline">
+              <li>
+                <span class="edu-year">2017 – 2019 · UFPR</span>
+                <span class="edu-title">Mestrado em Psicologia</span>
+                <p class="edu-desc">Universidade Federal do Paraná. Dissertação: <em>O conceito de Complexo Cultural em Psicologia Analítica</em> (orientação: Prof. Dr. Carlos Augusto Serbena).</p>
+              </li>
+              <li>
+                <span class="edu-year">2012 – 2016 · PUCPR</span>
+                <span class="edu-title">Graduação em Psicologia</span>
+                <p class="edu-desc">Pontifícia Universidade Católica do Paraná, com iniciação científica e monitoria.</p>
+              </li>
+              <li>
+                <span class="edu-year">2014 · México</span>
+                <span class="edu-title">Intercâmbio Acadêmico — UdeG</span>
+                <p class="edu-desc">Universidad de Guadalajara (Bolsista Santander Universidades).</p>
+              </li>
+              <li>
+                <span class="edu-year">2023 – 2026 · Interdisciplinar</span>
+                <span class="edu-title">Estudos complementares em Ciências Econômicas</span>
+                <p class="edu-desc">Base em economia, estatística e análise de dados aplicada à pesquisa sobre trabalho e dinheiro.</p>
+              </li>
+            </ol>
+          </div>
 
+          <aside class="emblema-card">
+            <img src="../assets/emblema-escrita.jpg" alt="Caderno e escrita clínica em Psicologia Analítica" />
+            <div class="emblema-card-body">
+              <p><strong>Clínica, cultura e pesquisa:</strong> uma escuta que olha para a história singular de cada pessoa em diálogo com o tempo, o trabalho e os símbolos coletivos em que ela vive.</p>
+            </div>
+          </aside>
+        </div>
+
+        <div class="prose" style="margin-top: 2.75rem;">
         <h2>Experiência clínica e docente</h2>
         <ul>
           <li><strong>Psicólogo Clínico (2016–atual):</strong> atendimento particular em Psicologia Analítica, atualmente na modalidade 100% online (português e espanhol).</li>
@@ -107,6 +171,7 @@
           <li><a href="https://orcid.org/0000-0001-6264-7035" target="_blank" rel="noopener noreferrer">ORCID (0000-0001-6264-7035) ↗</a></li>
           <li><a href="https://scholar.google.com/citations?hl=en&user=dM8wXJYAAAAJ" target="_blank" rel="noopener noreferrer">Google Acadêmico (Google Scholar) ↗</a></li>
         </ul>
+        </div>
       </div>
     </section>
   </main>
